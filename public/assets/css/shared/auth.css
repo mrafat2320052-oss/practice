@@ -1,0 +1,261 @@
+/* Shared authentication shell, controls and responsive welcome panel. */
+.mm-auth-page {
+  background:var(--paper);
+  color:var(--ink);
+  min-height:100svh
+}
+.mm-auth-header {
+  width:min(1200px,calc(100% - 80px));
+  margin:auto;
+  min-height:88px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  border-bottom:1px solid var(--line)
+}
+.mm-brand {
+  display:inline-flex;
+  font:400 34px/1 var(--font-heading);
+  letter-spacing:-1.4px
+}
+.mm-auth-mark,.mm-form-badge,.mm-welcome-emblem,.mm-submit-icon {
+  display:none
+}
+.mm-home-link {
+  font-size:12px;
+  border-bottom:1px solid var(--line);
+  padding-bottom:4px
+}
+.mm-home-link:hover {
+  border-color:var(--ink)
+}
+.mm-auth-main {
+  max-width:1200px;
+  margin:auto;
+  padding:48px 40px 30px
+}
+.mm-auth-card {
+  display:grid;
+  grid-template-columns:.95fr 1.05fr;
+  min-height:660px;
+  background:var(--surface);
+  border-radius:8px;
+  overflow:hidden
+}
+.mm-form-panel {
+  grid-column:2;
+  grid-row:1;
+  align-self:center;
+  padding:45px 50px;
+  min-width:0
+}
+.mm-form-intro {
+  margin-bottom:30px
+}
+.mm-eyebrow {
+  display:block;
+  font:400 10px/1.7 var(--font-meta);
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:20px
+}
+.mm-form-intro h1 {
+  font:300 62px/1.02 var(--font-heading);
+  letter-spacing:-.03em
+}
+.mm-form-intro p {
+  font-size:14px;
+  margin-top:15px
+}
+.auth-form {
+  display:grid;
+  gap:22px
+}
+.form-field {
+  display:grid;
+  gap:8px;
+  font-size:13px
+}
+.mm-auth-page .input-shell {
+  background:var(--paper);
+  min-height:49px;
+  padding-inline:14px
+}
+.mm-auth-page .input-shell>svg {
+  display:none
+}
+.mm-auth-page .input-shell input {
+  font-size:14px
+}
+.mm-auth-page input::placeholder {
+  color:#69776c;
+  opacity:1
+}
+.auth-submit {
+  width:100%;
+  min-height:48px;
+  font-size:14px
+}
+.mm-switch {
+  font-size:12px;
+  text-align:center;
+  margin-top:22px
+}
+.mm-switch a {
+  color:var(--ink);
+  border-bottom:1px solid var(--accent)
+}
+.mm-welcome-panel {
+  position:relative;
+  grid-column:1;
+  grid-row:1;
+  display:grid;
+  min-width:0;
+  background:var(--ink) url('../../../images/home-cleaning.jpg') center/cover;
+  color:var(--paper);
+  isolation:isolate
+}
+.mm-welcome-panel:before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:#132e2190;
+  z-index:-1
+}
+.mm-welcome-copy {
+  align-self:end;
+  padding:60px 40px;
+  grid-area:1/1
+}
+.mm-welcome-copy h2 {
+  font:300 clamp(44px,5vw,68px)/1.04 var(--font-heading);
+  letter-spacing:-.03em;
+  margin:25px 0
+}
+.mm-welcome-copy p {
+  color:var(--paper);
+  max-width:300px;
+  font-size:15px
+}
+.mm-welcome-line {
+  display:block;
+  width:42px;
+  height:1px;
+  background:#e0bc7d
+}
+.mm-outline-button {
+  display:inline-flex;
+  padding:10px 22px;
+  min-height:44px;
+  align-items:center;
+  justify-content:center;
+  border:1px solid #e9e6d880;
+  border-radius:30px;
+  margin-top:28px;
+  font-size:13px
+}
+.mm-outline-button:hover {
+  background:var(--paper);
+  color:var(--ink)
+}
+.mm-auth-footer {
+  margin-top:25px;
+  text-align:center;
+  font:400 10px/1.7 var(--font-meta);
+  text-transform:uppercase;
+  letter-spacing:.06em
+}
+@media(max-width:1000px) {
+  .mm-auth-main {
+    padding-inline:24px
+  }
+  .mm-form-panel {
+    padding:36px 28px
+  }
+  .mm-welcome-copy {
+    padding:40px 30px
+  }
+  .mm-auth-card {
+    grid-template-columns:.8fr 1.2fr
+  }
+  .mm-auth-header {
+    width:calc(100% - 48px)
+  }
+}
+@media(max-width:640px) {
+  .mm-auth-header {
+    width:calc(100% - 40px);
+    min-height:76px
+  }
+  .mm-brand {
+    font-size:30px
+  }
+  .mm-home-link {
+    font-size:11px
+  }
+  .mm-auth-main {
+    padding:25px 20px
+  }
+  .mm-auth-card {
+    grid-template-columns:1fr;
+    min-height:0
+  }
+  .mm-welcome-panel {
+    grid-row:1;
+    grid-column:1;
+    min-height:250px;
+    background-position:center 40%
+  }
+  .mm-welcome-copy {
+    padding:26px
+  }
+  .mm-welcome-copy h2 {
+    font-size:40px;
+    margin:16px 0
+  }
+  .mm-welcome-copy p {
+    font-size:13px;
+    max-width:270px
+  }
+  .mm-welcome-copy .mm-outline-button {
+    display:none
+  }
+  .mm-form-panel {
+    grid-column:1;
+    grid-row:2;
+    padding:32px 24px
+  }
+  .mm-form-intro h1 {
+    font-size:48px
+  }
+  .mm-eyebrow {
+    font-size:9px
+  }
+  .mm-auth-footer {
+    font-size:9px
+  }
+}
+.mm-auth-footer {
+  font-size:11px
+}
+@media(max-width:640px) {
+  .mm-auth-footer {
+    font-size:10px
+  }
+}
+
+.password-toggle {
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  font:inherit;
+  font-size:11px;
+  cursor:pointer;
+  padding:6px;
+}
+.password-toggle:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}

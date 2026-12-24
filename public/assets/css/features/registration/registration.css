@@ -1,0 +1,107 @@
+/* Feature: Registration. Styles specific to this form. */
+.account-type-icon,.radio-indicator {
+  display:none
+}
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px
+}
+.form-field-wide {
+  grid-column:1/-1
+}
+.account-type-fieldset {
+  padding:0;
+  margin:0;
+  border:0
+}
+.account-type-fieldset legend {
+  font-size:13px;
+  margin-bottom:12px
+}
+.account-type-options {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px
+}
+.account-type-card {
+  position:relative;
+  cursor:pointer
+}
+.account-type-card>input {
+  position:absolute;
+  top:19px;
+  left:13px;
+  width:15px;
+  height:15px;
+  accent-color:var(--ink);
+  margin:0
+}
+.account-type-inner {
+  display:block;
+  border:1px solid var(--line);
+  padding:14px 10px 14px 38px;
+  border-radius:6px
+}
+.account-type-inner strong {
+  display:block;
+  font-size:12px
+}
+.account-type-inner small {
+  display:block;
+  font-size:10px;
+  color:var(--muted);
+  margin-top:5px
+}
+.account-type-card input:checked+.account-type-inner {
+  border-color:var(--ink);
+  background:var(--paper)
+}
+.checkbox-label {
+  display:flex;
+  gap:10px;
+  align-items:start;
+  font-size:12px;
+  line-height:1.6;
+  color:var(--muted)
+}
+.checkbox-label input {
+  margin:3px 0 0;
+  flex-shrink:0;
+  width:15px;
+  height:15px;
+  accent-color:var(--ink)
+}
+@media(max-width:1000px) {
+  .form-grid {
+    grid-template-columns:1fr
+  }
+}
+@media(max-width:640px) {
+  .form-grid {
+    grid-template-columns:1fr
+  }
+  .account-type-inner {
+    padding-left:32px
+  }
+  .account-type-card>input {
+    left:10px
+  }
+  .account-type-inner strong {
+    font-size:11px
+  }
+  .account-type-inner small {
+    font-size:9px
+  }
+}
+.account-type-inner strong {
+  font-size:14px
+}
+.account-type-inner small {
+  font-size:11px
+}
+@media(max-width:640px) {
+  .account-type-options {
+    grid-template-columns:1fr
+  }
+}
